@@ -5,8 +5,8 @@
   "action_type": "node",
   "upstream": {
     "repository": "dawidd6/action-download-artifact",
-    "synced_tag": "v27",
-    "synced_commit": "eab87c9830c39eff17e5a6eadb20bfb4bc880477",
+    "synced_tag": "v28",
+    "synced_commit": "a92c7ae74cf1df8810783758581e485ac3aaa309",
     "archived": false
   },
   "build": {
