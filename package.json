@@ -1,11 +1,13 @@
 {
-  "name": "action-download-artifact",
+  "name": "@step-security/action-download-artifact",
+  "private": true,
   "main": "dist/index.js",
   "type": "module",
   "scripts": {
     "build": "ncc build main.js -o dist --source-map"
   },
   "author": "step-security",
+  "publisher": "step-security",
   "license": "MIT",
   "keywords": [
     "action",
@@ -18,9 +20,21 @@
     "@actions/core": "^3.0.1",
     "@actions/github": "^9.1.1",
     "adm-zip": "^0.6.1",
-    "axios": "^1.20.0"
+    "axios": "^1.23.0"
   },
   "devDependencies": {
     "@vercel/ncc": "^0.45.0"
+  },
+  "homepage": "https://github.com/step-security/action-download-artifact#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/step-security/action-download-artifact.git"
+  },
+  "bugs": {
+    "url": "https://github.com/step-security/action-download-artifact/issues"
+  },
+  "engines": {
+    "node": ">=24",
+    "npm": ">=11"
   }
 }
